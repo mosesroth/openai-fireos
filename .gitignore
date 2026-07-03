@@ -1,0 +1,16 @@
+node_modules/
+package-lock.json
+.DS_Store
+*.log
+android/build/
+android/app/build/
+android/.gradle/
+android/.cxx/
+android/local.properties
+build/
+*.vpkg
+*.apk
+!debug.keystore
+.gradle/
+buildinfo.json
+android/app/.cxx/
